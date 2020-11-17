@@ -37,7 +37,7 @@ This makes it unthinkable
 But quantum computers do
 From the traditional bcoin 840 million
 And then to the tcoin blockchain
-Its rate has increased tenfold 倍
+Its rate has increased tenfold 
 Under the role of the secondary party
 People used 84 million Dcoin
 Only 300,000 D tokens were acquired.
@@ -97,7 +97,7 @@ They're constantly communicating, they're interacting
 and even contribute your own wisdom
 everything in yourself
 For example, the simplest mobile phone
-He is also used by quantum clouds as an access node for Web 3.5 的访问节点
+He is also used by quantum clouds as an access node for Web 3.5 
 So personal centralization is the real centering
 In this space
 You'll find out
